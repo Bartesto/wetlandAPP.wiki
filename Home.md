@@ -5,11 +5,11 @@ This app has been developed to explore the potential of Shiny to aid in visualis
 ## The Process So Far...
 * SWWMP sites were obtained from the Wetland branch. 
 * Shape files were created that captured the extent of each wetland. 
-* These shape files were then used to extract the mean Landsat band 5 from the archive of imagery held by the RSSA section. During the extraction process imagery was QA'd for cloud.
+* These shape files were then used to extract the mean Landsat shortwave infrared band from the archive of imagery held by the RSSA section. During the extraction process imagery was QA'd for cloud.
 * The app then:
     * Matches depth measurements from the field to satellite data within a user specified allowable day range.
     * Further filters the data with a user specified allowable error margin for field depth measurements.
-    * Models the relationship using a linear log model.
+    * Models the relationship using a linear log model or linear.
     * Sketches the model fit.
     * Provides a summary table for the model so that you can see the effect of changing variables.
     * Sketches the predicted depths for the wetland using all suitable archived Landsat data.
